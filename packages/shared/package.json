@@ -1,0 +1,17 @@
+{
+    "name": "@repo/shared",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "exports": {
+      "./types/*": "./types/*.ts",
+      "./redis/*": "./redis/*.ts"
+    },
+    "dependencies": {
+      "ioredis": "^5.9.2"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+  }
+  
